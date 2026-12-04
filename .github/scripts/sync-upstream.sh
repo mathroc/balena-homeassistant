@@ -67,7 +67,7 @@ for _ in $(seq 100); do
     exit 1
   fi
 
-  printf '%s\n' "$unmerged" | grep '^UD ' | cut -c4- | while IFS= read -r f; do
+  printf '%s\n' "$unmerged" | { grep '^UD ' || true; } | cut -c4- | while IFS= read -r f; do
     echo "Keeping our deletion of $f"
     git rm --quiet -- "$f"
   done
