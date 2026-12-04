@@ -1,0 +1,9 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>klutchell/renovate-config"],
+  "forkProcessing": "enabled",
+  "includePaths": [
+    ".github/workflows/deploy.yml",
+    ".github/workflows/sync-upstream.yml"
+  ]
+}
